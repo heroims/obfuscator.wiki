@@ -6,6 +6,6 @@ The aim of this project is to provide tools in [llvm](http://www.llvm.org) to ob
 
 Most of these tools were implemented by students for their Bachelor projects or Master projects. The rest were developed by assistants at the [IICT](http://www.iict.ch/) (Institute for Information and Communication).
 
-* [Features](Features)
+* [Features](wiki/Features)
 
 
