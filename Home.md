@@ -8,5 +8,6 @@ Most of these tools were implemented by students for their Bachelor projects or 
 
 * [Contributors](wiki/Contributors)
 * [Features](wiki/Features)
+* [License](wiki/License)
 
 
