@@ -22,10 +22,12 @@ You can find here a list of the different contributors on the obfuscator-llvm pr
 > * Flattening, virtualization [current]
 
 * Michielin Julie
+> * julie.michielin -at-gmail.com
 > * Bachelor of Applied Sciences
 > * Bogus Control Flow
 
 * Stéphane Ongagna Ntobe
+> * [Mail](mailto:stephane.ongagnantobe@heig-vd.ch)
 > * Bachelor of Applied Sciences [current]
 
 * Wherli Johan
