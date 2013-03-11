@@ -2,6 +2,7 @@ You can find here a list of the different contributors on the obfuscator-llvm pr
 * Junod Pascal
 
 * Sébastien Bischof
+> * sebastien.bischof -at-gmail.com
 > * Bachelor of Applied Sciences
 > * Master of Applied Sciences
 > * Early research on flattening
