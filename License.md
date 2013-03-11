@@ -5,14 +5,6 @@ All files are distributed under the "University of Illinois/NCSA Open Source Lic
 > 
 > Copyright (c) 2012-2013 La Haute Ecole d'Ingénierie et de Gestion du Canton de Vaud (HEIG-VD).
 > All rights reserved.
->  
-> Developed by:
-> 
->    Junod Pascal, Rinaldini Julien, Michielin Julie
-> 
->    Heig-VD
-> 
->    http://heig-vd.ch
 > 
 > Permission is hereby granted, free of charge, to any person obtaining a copy of
 > this software and associated documentation files (the "Software"), to deal with
