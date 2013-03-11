@@ -17,7 +17,7 @@ You can find here a list of the different contributors on the obfuscator-llvm pr
 > * Bachelor of Applied Sciences
 > * Master of Applied Sciences [current]
 > * Assistant at IICT [current]
-> * Flattening, virtualization
+> * Flattening, virtualization [current]
 
 * Michielin Julie
 > * Bachelor of Applied Sciences
@@ -31,4 +31,4 @@ You can find here a list of the different contributors on the obfuscator-llvm pr
 > * Bachelor of Applied Sciences
 > * Master of Applied Sciences [current]
 > * Assistant at IICT [current]
-> * Tamper proofing
+> * Tamper proofing [current]
