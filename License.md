@@ -1,0 +1,1 @@
+All files are distributed under the "University of Illinois/NCSA Open Source License". A copy is available in the "obfuscator" repository.
