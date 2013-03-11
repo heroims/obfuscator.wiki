@@ -8,6 +8,7 @@ You can find here a list of the different contributors on the obfuscator-llvm pr
 > * Early research on flattening
 
 * Grégory Ruch
+> * greg.ruch -at-gmail.com
 > * Bachelor of Applied Sciences
 > * Master of Applied Sciences
 > * Assistant at IICT
