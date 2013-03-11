@@ -1,0 +1,1 @@
+The purpose of this method is to flatten the control flow graph of a program.
