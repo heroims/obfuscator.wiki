@@ -1,6 +1,6 @@
 The purpose of this method is to flatten the control flow graph of a program.
 
-Here is an exmaple. Consider this very simple C program : 
+Here is an example. Consider this very simple C program : 
 ```
 #include <stdlib.h>
 int main(int argc, char** argv) {
