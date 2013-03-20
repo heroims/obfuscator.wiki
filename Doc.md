@@ -1,3 +1,5 @@
+You will find here some informations on how to get, build and use our project.
+
 # Getting the source and building
 
 ```
