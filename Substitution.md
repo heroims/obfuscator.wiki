@@ -87,3 +87,5 @@ For the moment these substitutions are available :
 %5 = and i32 %0, %4
 %6 = or i32 %3, %5
 ```
+
+When multiple substitutions are available (e.g for the 'add' and 'sub'), the pass will pick up a random substitution for each instruction.
