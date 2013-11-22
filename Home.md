@@ -4,6 +4,6 @@ The aim of this project is to provide an open-source fork of the [LLVM](http://w
 
 * [Features](wiki/Features)
 * [Installation](wiki/Installation)
-* [How to Contribute](wiki/How_to_Contribute)
+* [How to Contribute](wiki/How to Contribute)
 * [Contributors](wiki/Contributors)
 * [License](wiki/License)
