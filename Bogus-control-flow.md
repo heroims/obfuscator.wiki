@@ -1,4 +1,4 @@
-This method modify the call graph by adding a basicblock before the current basicblock. It contain an opaque predicate and then make a conditional jump to the original basicblock.
+This method modifies the call graph by adding a basic block before the current basicblock. It contain an opaque predicate and then make a conditional jump to the original basicblock.
 
 The original basicblock is also cloned and filled up with junks instructions randomly choosen.
 
