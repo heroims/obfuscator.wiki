@@ -1,8 +1,10 @@
 **What is the purpose of Obfuscator-LLVM?**
 
-The main goal of Obfuscator-LLVM is to 
+The main goal of Obfuscator-LLVM is to strengthen software with respect to reverse-engineering and modification at compilation-time. 
 
 **What is obfuscation?**
+
+According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. 
 
 **What is tamper-proofing?**
 
