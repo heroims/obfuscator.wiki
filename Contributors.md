@@ -1,40 +1,15 @@
-You can find here a list of the different contributors on the Obfuscator-LLVM project :
+Here is a list of the different contributors on the Obfuscator-LLVM project :
 
-* [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer currently working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland (HEIG-VD). He has initiated the Obfuscator-LLVM project, and serves currently as project manager, crazy idea generator and bug hunter.
+* [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer currently working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland ([HEIG-VD](http://www.heig-vd.ch)). He has initiated the Obfuscator-LLVM project, and serves currently as project manager, crazy idea generator and bug hunter.
 
+* Julien **Rinaldini** is a software developer currently terminating a master in engineering. He has worked since September 2010 on the Obfuscator-LLVM project and is the author of the code flattening pass. He currently writes his master thesis on procedure merging techniques. 
 
-* Sébastien Bischof
-> * sebastien.bischof -at-gmail.com
-> * Bachelor of Applied Sciences
-> * Master of Applied Sciences
-> * Early research on flattening
+* Johan **Wehrli** is a software developer currently terminating a master in engineering. He has worked since February 2013 on the Obfuscator-LLVM project and he currently writes his master thesis on code tamper-proofing techniques.
 
-* Grégory Ruch
-> * greg.ruch -at-gmail.com
-> * Bachelor of Applied Sciences
-> * Master of Applied Sciences
-> * Assistant at IICT
-> * Research on "Abstract syntax tree Transformation"
+* Julien **Michielin** is a security engineer currently working for [Kudelski Security](http://www.kudelskisecurity.com). During her bachelor thesis in 2012, she wrote the bogus control flow insertion pass and several instruction substitutions.
 
-* Rinaldini Julien
-> * [Mail](mailto:julien.rinaldini@heig-vd.ch)
-> * Bachelor of Applied Sciences
-> * Master of Applied Sciences [current]
-> * Assistant at IICT [current]
-> * Flattening, virtualization [current]
+* Stéphane **Ongagna** is a security engineer. He wrote his bachelor thesis in 2013 on procedure merging and contributed to several instruction substitutions.
 
-* Michielin Julie
-> * julie.michielin -at-gmail.com
-> * Bachelor of Applied Sciences
-> * Bogus Control Flow
+* Grégory **Ruch** is a software developer currently working at [ELCA](http://www.elca.ch). He wrote a semester thesis on code manipulation in the Clang front-end in 2010. His main contribution was to push us towards working with the LLVM intermediate representation. 
 
-* Stéphane Ongagna Ntobe
-> * [Mail](mailto:stephane.ongagnantobe@heig-vd.ch)
-> * Bachelor of Applied Sciences [current]
-
-* Wehrli Johan
-> * [Mail](mailto:johan.wehrli@heig-vd.ch)
-> * Bachelor of Applied Sciences
-> * Master of Applied Sciences [current]
-> * Assistant at IICT [current]
-> * Tamper proofing [current]
+* Sébastien **Bischof** is a software developer currently working at [ELCA](http://www.elca.ch). He wrote a semester thesis on code flattening in 2009 and wrote a first prototype in Python. He main contribution was to push us towards the LLVM compilation suite. 
