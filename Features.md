@@ -6,5 +6,3 @@ Here is a list of the different features that are currently available :
 Currently under heavy development :
 * Functions merging
 * Tamper proofing
-
-All these are features are available directly via the `-mllvm` flag (see the [documentation](doc)).
