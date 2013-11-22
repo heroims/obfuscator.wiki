@@ -13,7 +13,7 @@ The original basic block is also cloned and filled up with junks instructions ra
 
 # Implemented Technique
 
-Here is an example: given the C code snippet 
+Here is an example: the following C code snippet 
 ```
 #include <stdlib.h>
 int main(int argc, char** argv) {
@@ -25,13 +25,14 @@ int main(int argc, char** argv) {
   return 0;
 }
 ```
-wich has this call graph :
+
+translates to the following intermediate representation:
 
 <p align="center">
 <img src="images/main_c.png" alt="main_c"/>
 </p>
 
-After the bogus control flow pass, we obtain this call graph :
+After the bogus controlflow pass, we might obtain the following flow graph :
 
 <p align="center">
 <img src="images/main_c_bcf.png" alt="main_c_bcf"/>
