@@ -20,11 +20,11 @@ The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend f
 2. `-sub` for the [instruction substitution](Instructions_Substitution) pass
 3. `-bcf` for the [bogus control flow](Bogus_Control_Flow) pass
 
-Imagine that you have a code file named 'test.c' and that you want to use the substitution pass; just call clang like that :
+Imagine that you have a code file named `test.c` and that you want to use the substitution pass; just call `clang` like that :
 ```
 $ path_to_the_build/Debug+Asserts/bin/clang test.c -o test -mllvm -sub
 ```
-Of course, you can call more than one pass at a time (e.g flattening+substitution) : 
+Of course, you can call more than one pass at a time (e.g flattening and substitutions) : 
 ```
 $ path_to_the_build/Debug+Asserts/bin/clang test.c -o test -mllvm -sub -mllvm -fla
 ```
@@ -33,18 +33,18 @@ For each pass, there is two others flags to control what you want to obfuscate. 
 ```
 $ path_to_the_build/Debug+Asserts/bin/clang test.c -o test -mllvm -sub -perSUB=34
 ```
-this will obfuscate all functions in your code with a chance of 34%.
+this will obfuscate all functions in your code with a probability of 34%.
 
-The second flag allow you to tell the pass to obfuscate only a list of function (-funcFLA, -funcSUB, -funcBCF). If you have a file with 3 functions in it (foo(...),bar(...),main(...)) and that you want to obfuscate only the foo(...) and bar(...) function, you can call clang like that :
+The second flag allow you to tell the pass to obfuscate only a list of function (-funcFLA, -funcSUB, -funcBCF). If you have a file with 3 functions in it (`foo()`, `bar()`, `main()`) and that you want to obfuscate only the `foo()` and `bar()` function, you can call `clang` like that :
 ```
 $ path_to_the_build/Debug+Asserts/bin/clang test.c -o test -mllvm -fla -funcFLA="foo,bar"
 ```
-will only obfuscate the foo(...) and bar(...) functions.
+will only obfuscate the `foo()` and `bar()` routines.
 
 If you have a project using the 'autotools' and you want to compile it with obfuscation, you can do that :
 ```
 $ CC=path_to_the_build/Debug+Asserts/bin/clang
-$ CFLAGS+="-mllvm -fla" or CXXFLAGS+="-mllvm -fla" (or any other obfuscation, -func flags,...)
+$ CFLAGS+="-mllvm -fla" or CXXFLAGS+="-mllvm -fla" (or any other obfuscation-related flags)
 $ ./configure
 $ make
 ```
