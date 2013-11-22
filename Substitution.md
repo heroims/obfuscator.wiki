@@ -1,8 +1,16 @@
+# Description
+
 The goal of this obfuscating technique consists in substituting standard binary operators (like addition, subtraction, boolean operators) by functionally equivalent, but more complicated sequences of instructions. When several equivalent instructions sequence are available, one is chosen at random. 
 
 This kind of obfuscation is rather straightforward and does not add a lot of security, as it can easily be removed by re-optimizing the generated code. However, provided the pseudo-random generator is seeded with different values, instructions substitutions bring diversity in the produced binary.
 
 Currently, only operators on integers are available, as substituting operators on floating-point values bring  rounding errors and unnecessary numerical inaccuracy.
+
+# Available Compiler Options
+
+* `-mllvm -sub`: activate instructions substitution
+  * `-mllvm -funcSUB="func1,func2,func3"`: activate substitution only on functions `func1`, `func2` and `func3`
+  * `-mllvm -perSUB=20`: activate substitution on a function only with a probability of 20%
 
 For the moment, the following substitutions are available :
 * Addition
