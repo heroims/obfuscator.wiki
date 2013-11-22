@@ -13,7 +13,7 @@ The original basic block is also cloned and filled up with junks instructions ra
 
 # Implemented Technique
 
-Here is an example. This is the C code : 
+Here is an example: given the C code snippet 
 ```
 #include <stdlib.h>
 int main(int argc, char** argv) {
