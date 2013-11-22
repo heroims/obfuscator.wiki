@@ -4,6 +4,10 @@ The purpose of this pass is to completely flatten the control flow graph of a pr
 
 # Available Compiler Options
 
+* `-mllvm -fla`: activates code flattening
+* `-mllvm -funcFLA="func1,func2,func3"`: if code flattening is activated, apply it only on functions `func1`, `func2` and `func3`
+* `-mllvm -perFLA=20`: if code flattening is activated, apply it  with a probability of 20% on each function
+
 # Implemented Technique
 
 Here is an example. Consider this very simple C program : 
