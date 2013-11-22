@@ -1,5 +1,7 @@
-You can find here a list of the different contributors on the obfuscator-llvm project :
-* Junod Pascal
+You can find here a list of the different contributors on the Obfuscator-LLVM project :
+
+* [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer currently working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland (HEIG-VD). He has initiated the Obfuscator-LLVM project, and serves currently as project manager, crazy idea generator and bug hunter.
+
 
 * Sébastien Bischof
 > * sebastien.bischof -at-gmail.com
