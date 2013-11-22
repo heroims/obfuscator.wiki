@@ -1,4 +1,4 @@
-Here is a list of the different contributors on the Obfuscator-LLVM project :
+Here is a list of the current contributors to the Obfuscator-LLVM project :
 
 * [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer currently working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland ([HEIG-VD](http://www.heig-vd.ch)). He has initiated the Obfuscator-LLVM project, and serves currently as project manager, crazy idea generator and bug hunter.
 
