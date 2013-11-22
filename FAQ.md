@@ -4,18 +4,40 @@ The main goal of Obfuscator-LLVM is to strengthen software with respect to rever
 
 **What is obfuscation?**
 
-According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. 
+According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. [Software reverse engineering](http://en.wikipedia.org/wiki/Reverse_engineering#Reverse_engineering_of_software) is an operation performed for understanding how  software works; people use to it for several reasons, legitimate or not: understanding undocumented APIs, vulnerability discovery, intellectual property stealing, malware analysis, licensing mechanisms circumvention, etc.
+
+**Why giving such a tool freely to bad guys?**
+
+People writing malware, viruses, etc. already heavily use software obfuscation to slow down security analysts. They mainly use ad-hoc tools, some of which are public. But many software developers do not have access to strong software protection tools. Obfuscator-LLVM is there to fill the gap.
 
 **What is tamper-proofing?**
 
+Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing, but we are working on it intensely. 
+
 **How secure is Obfuscator-LLVM?**
+
+For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it can slow down a bit a lambda reverse engineer, but it will probably not be able to slow down a skilled reverse engineer for a very long time. Still, we expect that future releases will increase the security level in a significant way.  
 
 **How was tested Obfuscator-LLVM?**
 
+Obviously, ensuring that a compiler produces functionally correct code is not an easy task. We currently test on several cryptographic libraries, like OpenSSL, GMP, libtomcrypt, that possess extensive test suites, to verify that the produced code is correct. We have also tested it on non-cryptographic software, like MySQL and Imagemagick.  
+
 **Can I use Obfuscator-LLVM in production code?**
+
+Definitely, no! At the moment, although we are pretty confident about its correct working, Obfuscator-LLVM needs probably far more testing in many different conditions and scenarios before one can use it in production code. Consider it as an advanced prototype!
+
+**Why publishing an obfuscating compiler as open-source code? Isn't code obfuscation security by obscurity?**
+
+Yes, in a way, obfuscating code is bringing security by obscurity to software. However, we feel that it must be possible to audit the inner working of an obfuscating compiler, in order to rule out backdoor insertions.
 
 **How can I contribute to Obfuscator-LLVM?**
 
+Please read our [How to Contribute](wiki/How to Contribute) page.
+
 **Obfuscator-LLVM appears to produce different binaries each time it is called. Why?**
 
+Obfuscator-LLVM is heavily randomized. It makes use of a cryptographically secure pseudo-random generator (PRNG) built around the AES128 block cipher operated in counter mode. Every time the compiler is invoked, the PRNG is seeded through `/dev/random`. If you need to generate two times the same binary, you can seed the PRNG through the `-mllvm -aesSeed=DEADBEEFDEADBEEFCAFEBABECAFEBABE` compilation flag, by providing the seed as a 128-bit value expressed in hexadecimal notation.
+
 **How much slower is obfuscated code?**
+
+Obfuscated code will be certainly be slower than non-protected one, but it is very difficult to give an answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, etc.) 
