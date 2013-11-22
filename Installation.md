@@ -14,13 +14,13 @@ When the build is finished, you should have all the binaries in build/Debug+Asse
 Note that this source tree contain LLVM and Clang.
 
 # How to use it
-The simple way to use our obfuscation passes, is to pass a flag to the LLVM backend from Clang. The current available flags are :
+The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend from Clang. The current available flags are :
 
-1. -fla for the [flattening](Flattening) pass
-2. -sub for the [substitution](Substitution) pass
-3. -bcf for the [bogus control flow](Bogus_Control_Flow) pass
+1. `-fla` for the [code flattening](Code_Flattening) pass
+2. `-sub` for the [instruction substitution](Instructions_Substitution) pass
+3. `-bcf` for the [bogus control flow](Bogus_Control_Flow) pass
 
-Imagine that you have a code file named 'test.c' and that you want to use the substitution pass just call clang like that :
+Imagine that you have a code file named 'test.c' and that you want to use the substitution pass; just call clang like that :
 ```
 $ path_to_the_build/Debug+Asserts/bin/clang test.c -o test -mllvm -sub
 ```
