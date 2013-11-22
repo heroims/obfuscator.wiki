@@ -1,6 +1,6 @@
-This method modifies the call graph by adding a basic block before the current basicblock. It contain an opaque predicate and then make a conditional jump to the original basicblock.
+This method modifies a function call graph by adding a basic block before the current basic block. This new basic block contains an opaque predicate and then makes a conditional jump to the original basic block.
 
-The original basicblock is also cloned and filled up with junks instructions randomly choosen.
+The original basic block is also cloned and filled up with junks instructions randomly chosen.
 
 Here is an example. This is the C code : 
 ```
