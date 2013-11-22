@@ -2,11 +2,11 @@
 
 Three mailing lists are available:
 
-* `dev@o-llvm.org` is a mailing list related to the development of the Obfuscator-LLVM project. One can subscribe to it by sending an e-mail to `dev-subscribe@o-llvm.org`. 
+* `dev@o-llvm.org` is a mailing list related to the development of Obfuscator-LLVM. One can subscribe to it by sending an e-mail to `dev-subscribe@o-llvm.org`. 
 
-* `users@o-llvm.org` is a mailing list for users of the Obfuscator-LLVM project. One can subscribe to it by sending an e-mail to `users-subscribe@o-llvm.org`. 
+* `users@o-llvm.org` is a mailing list for users of Obfuscator-LLVM. One can subscribe to it by sending an e-mail to `users-subscribe@o-llvm.org`. 
 
-* `announce@o-llvm.org` is a mailing list where the new versions of the Obfuscator-LLVM tool will be announced. One can subscribe to it by sending an e-mail to `announce-subscribe@o-llvm.org`. 
+* `announce@o-llvm.org` is a mailing list where the new versions of Obfuscator-LLVM will be announced. One can subscribe to it by sending an e-mail to `announce-subscribe@o-llvm.org`. 
 
 # Bug Reporting
 
