@@ -10,7 +10,7 @@ $ ../obfuscator/configure
 $ make -j5
 ```
 
-When the build is finished, you should have all the binaries in build/Debug+Asserts/bin.
+When the build is finished, you should have all the binaries in `build/Debug+Asserts/bin`.
 Note that this source tree contain LLVM and Clang.
 
 # How to use it
