@@ -1,4 +1,4 @@
-All files are distributed under the "University of Illinois/NCSA Open Source License" (a copy is also available on the "obfuscator" repository): 
+All files related to the obfuscation passes are distributed under the same license than LLVM, namely the "University of Illinois/NCSA Open Source License" (a copy is also available on the "obfuscator" repository): 
 
 > University of Illinois/NCSA
 > Open Source License
@@ -20,8 +20,8 @@ All files are distributed under the "University of Illinois/NCSA Open Source Lic
 >      this list of conditions and the following disclaimers in the
 >      documentation and/or other materials provided with the distribution.
 > 
->    * Neither the names of the LLVM Team, University of Illinois at
->      Urbana-Champaign, nor the names of its contributors may be used to
+>    * Neither the names of the Obfuscator-LLVM Team, La Haute Ecole d'Ingénierie et de 
+>      Gestion du Canton de Vaud (HEIG-VD), nor the names of its contributors may be used to
 >      endorse or promote products derived from this Software without specific
 >      prior written permission.
 > 
