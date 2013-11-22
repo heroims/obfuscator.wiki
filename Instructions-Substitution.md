@@ -9,8 +9,8 @@ Currently, only operators on integers are available, as substituting operators o
 # Available Compiler Options
 
 * `-mllvm -sub`: activate instructions substitution
-  * `-mllvm -funcSUB="func1,func2,func3"`: if instructions substitution is activated, apply it only on functions `func1`, `func2` and `func3`
-  * `-mllvm -perSUB=20`: if instructions substitution is activated, apply it  with a probability of 20% on each function
+* `-mllvm -funcSUB="func1,func2,func3"`: if instructions substitution is activated, apply it only on functions `func1`, `func2` and `func3`
+* `-mllvm -perSUB=20`: if instructions substitution is activated, apply it  with a probability of 20% on each function
 
 # Implemented Techniques
 
