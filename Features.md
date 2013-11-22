@@ -3,7 +3,7 @@ Here is a list of the different features that are currently available :
 * [Bogus Control Flow](Bogus_Control_Flow) `-mllvm -bcf`
 * [Code Flattening](Flattening) `-mllvm -fla`
 
-Currently in development :
+Currently under heavy development :
 * Functions merging
 * Tamper proofing
 
