@@ -13,7 +13,6 @@ options:bn(64,64) rc4(ptr,char) des(idx,cisc,16,int) aes(partial) idea(int) blow
 compiler: obfuscator-llvm/working_branch/obfuscator-llvm/build/bin/Release/clang -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -arch x86_64 -O3 -DL_ENDIAN -Wall
 The 'numbers' are in 1000s of bytes per second processed.
 type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
-md2                  0.00         0.00         0.00         0.00         0.00 
 mdc2             10450.82k    12748.52k    13755.33k    14005.93k    14203.12k
 md4              27248.45k    96638.50k   279214.93k   519984.13k   700391.42k
 md5              23552.89k    78022.21k   202613.08k   337656.15k   412469.93k
@@ -26,7 +25,6 @@ des ede3         24516.60k    24958.23k    25100.03k    25250.47k    25171.29k
 idea cbc         73158.38k    74576.09k    75967.66k    77267.09k    77381.63k
 seed cbc         71983.39k    72445.91k    73584.21k    73431.38k    72663.04k
 rc2 cbc          37102.64k    37653.50k    37897.73k    38077.44k    38180.18k
-rc5-32/12 cbc        0.00         0.00         0.00         0.00         0.00 
 blowfish cbc    101456.64k   106090.73k   107352.06k   108227.93k   109370.05k
 cast cbc        104081.62k   107719.83k   108543.74k   110250.33k   110968.83k
 aes-128 cbc     166374.77k   170936.25k   172209.66k   174535.00k   172725.59k
