@@ -10,6 +10,15 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29
 
 Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing, but we are working on it intensely. 
 
+**How secure is Obfuscator-LLVM?**
+
+For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. Still, we expect that future releases will increase the security level in a significant way.  
+
+**How much slower is obfuscated code?**
+
+Obfuscated code will certainly be slower than non-protected one, but it is very difficult to give a generic answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, optimizations used, etc.). You must also expect that the code size will grow.
+
+
 **Which programming languages are supported by Obfuscator-LLVM?**
 
 The [Clang](http://clang.llvm.org/) front-end supports C, C++, Objective-C and Objective-C++. Additionally, one can use LLVM as a GCC back-end through the [DragonEgg](http://dragonegg.llvm.org/) plugin. DragonEgg fully supports Ada, C, C++ and Fortran and it has partial support for Go, Java, Objective-C as well as Objective-C++.
@@ -17,14 +26,6 @@ The [Clang](http://clang.llvm.org/) front-end supports C, C++, Objective-C and O
 **Which target platforms are support by Obfuscator-LLVM?**
 
 As Obfuscator-LLVM is currently working on the Intermediate Representation (IR), it supports all platforms supported by LLVM, i.e., x86, x86-64, PowerPC, PowerPC-64, ARM, Thumb, SPARC, Alpha, CellSPU, MIPS, MSP430, SystemZ, and XCore. DragonEgg, on its side, supports x86-32, x86-64 and ARM processor families.
-
-**Why giving such a tool freely to bad guys?**
-
-People writing malware, viruses, etc. already heavily use software obfuscation to slow down security analysts. They mainly use ad-hoc tools, some of which are public. But many software developers do not have access to strong software protection tools. Obfuscator-LLVM is there to fill the gap.
-
-**How secure is Obfuscator-LLVM?**
-
-For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. Still, we expect that future releases will increase the security level in a significant way.  
 
 **How are you testing Obfuscator-LLVM?**
 
@@ -46,6 +47,7 @@ Please read our [How to Contribute](wiki/How to Contribute) page.
 
 Obfuscator-LLVM is heavily randomized. It makes use of a cryptographically secure pseudo-random generator (PRNG) built around the AES128 block cipher operated in counter mode. Every time the compiler is invoked, the PRNG is seeded through `/dev/random`. If you need to generate two times the same binary, you can seed the PRNG through the `-mllvm -aesSeed=DEADBEEFDEADBEEFCAFEBABECAFEBABE` compilation flag, by providing the seed as a 128-bit value expressed in hexadecimal notation.
 
-**How much slower is obfuscated code?**
+**Why giving such a tool freely to bad guys?**
 
-Obfuscated code will certainly be slower than non-protected one, but it is very difficult to give a generic answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, optimizations used, etc.).
+People writing malware, viruses, etc. already heavily use software obfuscation to slow down security analysts. They mainly use ad-hoc tools, some of which are public. But many software developers do not have access to strong software protection tools. Obfuscator-LLVM is there to fill the gap.
+
