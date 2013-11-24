@@ -4,7 +4,7 @@ The main goal of Obfuscator-LLVM is to strengthen software with respect to rever
 
 **What is obfuscation?**
 
-According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. [Software reverse engineering](http://en.wikipedia.org/wiki/Reverse_engineering#Reverse_engineering_of_software) is an operation performed for understanding how  software works; people use to it for several reasons, legitimate or not: understanding undocumented APIs, vulnerability discovery, intellectual property stealing, malware analysis, licensing mechanisms circumvention, etc.
+According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. [Software reverse engineering](http://en.wikipedia.org/wiki/Reverse_engineering#Reverse_engineering_of_software) is an operation performed for understanding how  software works; people use to it for several reasons, legitimate or not: understanding undocumented APIs or protocols, vulnerability discovery, intellectual property stealing, malware analysis, licensing mechanisms circumvention, etc.
 
 **Which programming languages are supported by Obfuscator-LLVM?**
 
