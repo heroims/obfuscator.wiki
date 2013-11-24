@@ -36,7 +36,7 @@ Probably not! At the moment, although we are pretty confident about its correct 
 
 **Why publishing an obfuscating compiler as open-source code? Isn't code obfuscation security by obscurity?**
 
-Yes, in a way, obfuscating code is bringing security by obscurity to software. However, we feel that it must be possible to audit the inner working of an obfuscating compiler, in order to rule out backdoor insertions.
+It is true, that in a certain way, implementing software protection techniques is bringing security by obscurity to software. However, we feel that it must be possible to audit the inner working of an obfuscating compiler, in order to rule out backdoor insertions. The price to pay is that automated reverse-engineering tools specifically targeting Obfuscator-LLVM will be easier to write. 
 
 **How can I contribute to Obfuscator-LLVM?**
 
