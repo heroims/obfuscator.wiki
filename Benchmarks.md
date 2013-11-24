@@ -179,7 +179,87 @@ dsa 2048 bits 0.001441s 0.001680s    694.2    595.1
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -fla` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
 
+  * Size of `libcrypto.a`: 4'388'912 bytes
+  * Size of `libssl.a`   :   867'456 bytes 
 
+```
+OpenSSL 1.0.1e 11 Feb 2013
+built on: Sun Nov 24 14:48:40 CET 2013
+options:bn(64,64) rc4(ptr,char) des(idx,cisc,16,int) aes(partial) idea(int) blowfish(idx) 
+compiler: obfuscator-llvm/working_branch/obfuscator-llvm/build/bin/Release/clang -mllvm -fla -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -arch x86_64 -O3 -DL_ENDIAN -Wall
+The 'numbers' are in 1000s of bytes per second processed.
+type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
+mdc2              3147.92k     5458.60k     6628.44k     7112.70k     7208.96k
+md4               5270.57k    19013.69k    76678.14k   227155.63k   554146.33k
+md5               4626.06k    17899.95k    63085.57k   175522.13k   357381.46k
+hmac(md5)        18593.96k    59368.79k   166442.24k   303795.54k   399447.38k
+sha1              5295.80k    19771.07k    63066.11k   151979.07k   251972.27k
+rmd160            5320.31k    19637.99k    64942.85k   154044.07k   257329.83k
+rc4             158282.67k   243777.07k   294796.97k   311411.03k   317041.32k
+des cbc          53353.97k    59928.38k    62774.54k    61767.00k    62272.85k
+des ede3         22366.79k    23386.33k    23551.83k    23786.84k    23786.84k
+idea cbc         30553.26k    34631.66k    35675.22k    36117.16k    35995.65k
+seed cbc         55056.38k    58866.22k    62876.50k    63363.07k    63709.18k
+rc2 cbc          28771.61k    30533.89k    30707.37k    30971.56k    30801.92k
+blowfish cbc     80185.83k    94998.36k    99342.68k    99886.08k   100898.13k
+cast cbc         79391.55k    92747.71k    96983.47k    98133.33k    98344.96k
+aes-128 cbc      91738.17k   100095.27k   107063.47k   109550.25k   109202.09k
+aes-192 cbc      78510.10k    87663.06k    94199.30k    96413.01k    96343.38k
+aes-256 cbc      74427.27k    81741.65k    85364.31k    85644.63k    86201.69k
+camellia-128 cbc    61714.94k    64085.55k    68229.12k    67995.31k    67843.41k
+camellia-192 cbc    47599.07k    53539.50k    56563.33k    57370.28k    57661.82k
+camellia-256 cbc    52983.96k    55252.99k    57102.68k    57638.57k    57554.26k
+sha256            6693.25k    15545.51k    28149.16k    35052.20k    38032.73k
+sha512            4058.90k    16660.07k    27805.70k    40517.63k    46282.07k
+whirlpool        11716.12k    28506.20k    52885.08k    66890.07k    72723.11k
+aes-128 ige      52744.46k    71490.65k    81655.38k    83492.86k    83435.52k
+aes-192 ige      47672.85k    65313.05k    73157.63k    74373.46k    76346.71k
+aes-256 ige      46832.80k    60755.22k    67142.74k    69747.03k    69798.57k
+ghash            81151.40k    93627.78k    99240.11k    98703.70k   100321.96k
+                  sign    verify    sign/s verify/s
+rsa  512 bits 0.001960s 0.000160s    510.2   6266.2
+rsa 1024 bits 0.009891s 0.000421s    101.1   2377.3
+rsa 2048 bits 0.054645s 0.001368s     18.3    730.7
+rsa 4096 bits 0.328710s 0.004602s      3.0    217.3
+                  sign    verify    sign/s verify/s
+dsa  512 bits 0.001745s 0.001921s    573.2    520.6
+dsa 1024 bits 0.004500s 0.005285s    222.2    189.2
+dsa 2048 bits 0.013680s 0.016529s     73.1     60.5
+                              sign    verify    sign/s verify/s
+ 160 bit ecdsa (secp160r1)   0.0012s   0.0062s    831.1    160.1
+ 192 bit ecdsa (nistp192)   0.0012s   0.0062s    834.3    162.0
+ 224 bit ecdsa (nistp224)   0.0016s   0.0086s    617.0    116.3
+ 256 bit ecdsa (nistp256)   0.0018s   0.0094s    557.9    105.9
+ 384 bit ecdsa (nistp384)   0.0034s   0.0192s    293.3     52.1
+ 521 bit ecdsa (nistp521)   0.0060s   0.0348s    167.6     28.7
+ 163 bit ecdsa (nistk163)   0.0017s   0.0059s    592.7    170.4
+ 233 bit ecdsa (nistk233)   0.0031s   0.0078s    319.2    127.4
+ 283 bit ecdsa (nistk283)   0.0045s   0.0147s    221.0     68.2
+ 409 bit ecdsa (nistk409)   0.0098s   0.0271s    102.3     36.9
+ 571 bit ecdsa (nistk571)   0.0198s   0.0552s     50.4     18.1
+ 163 bit ecdsa (nistb163)   0.0017s   0.0063s    593.3    159.8
+ 233 bit ecdsa (nistb233)   0.0031s   0.0083s    325.3    120.8
+ 283 bit ecdsa (nistb283)   0.0046s   0.0161s    219.7     62.2
+ 409 bit ecdsa (nistb409)   0.0101s   0.0302s     99.0     33.1
+ 571 bit ecdsa (nistb571)   0.0203s   0.0626s     49.3     16.0
+                              op      op/s
+ 160 bit ecdh (secp160r1)   0.0055s    181.9
+ 192 bit ecdh (nistp192)   0.0055s    180.6
+ 224 bit ecdh (nistp224)   0.0076s    132.1
+ 256 bit ecdh (nistp256)   0.0082s    121.5
+ 384 bit ecdh (nistp384)   0.0169s     59.1
+ 521 bit ecdh (nistp521)   0.0297s     33.7
+ 163 bit ecdh (nistk163)   0.0029s    340.1
+ 233 bit ecdh (nistk233)   0.0040s    251.7
+ 283 bit ecdh (nistk283)   0.0075s    132.7
+ 409 bit ecdh (nistk409)   0.0135s     73.9
+ 571 bit ecdh (nistk571)   0.0283s     35.4
+ 163 bit ecdh (nistb163)   0.0031s    323.2
+ 233 bit ecdh (nistb233)   0.0041s    243.9
+ 283 bit ecdh (nistb283)   0.0080s    125.5
+ 409 bit ecdh (nistb409)   0.0144s     69.6
+ 571 bit ecdh (nistb571)   0.0289s     34.6
+```
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -fla -mllvm -bcf` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
 
