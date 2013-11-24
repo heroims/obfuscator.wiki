@@ -26,7 +26,7 @@ People writing malware, viruses, etc. already heavily use software obfuscation t
 
 For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. Still, we expect that future releases will increase the security level in a significant way.  
 
-**How was tested Obfuscator-LLVM?**
+**How are you testing Obfuscator-LLVM?**
 
 Obviously, ensuring that a compiler produces functionally correct code is not an easy task. We currently test on several cryptographic libraries, like [OpenSSL](http://www.openssl.org), [GMP](http://www.gmplib.org), [libtomcrypt](http://libtom.org/?page=features&newsitems=5&whatfile=crypt), that possess extensive test suites, to verify that the produced code is correct. We have also tested it on non-cryptographic software, like [MySQL](http://www.mysql.com) and [Imagemagick](http://www.imagemagick.org/script/index.php).  
 
