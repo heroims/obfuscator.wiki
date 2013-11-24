@@ -6,6 +6,10 @@ The main goal of Obfuscator-LLVM is to strengthen software with respect to rever
 
 According to [Wikipedia](http://en.wikipedia.org/wiki/Obfuscation_%28software%29), _obfuscation is the deliberate act of creating obfuscated code, i.e. source or machine code that is difficult for humans to understand_. [Software reverse engineering](http://en.wikipedia.org/wiki/Reverse_engineering#Reverse_engineering_of_software) is an operation performed for understanding how  software works; people use to it for several reasons, legitimate or not: understanding undocumented APIs or protocols, vulnerability discovery, intellectual property stealing, malware analysis, licensing mechanisms circumvention, etc.
 
+**What is tamper-proofing?**
+
+Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing, but we are working on it intensely. 
+
 **Which programming languages are supported by Obfuscator-LLVM?**
 
 The [Clang](http://clang.llvm.org/) front-end supports C, C++, Objective-C and Objective-C++. Additionally, one can use LLVM as a GCC back-end through the [DragonEgg](http://dragonegg.llvm.org/) plugin. DragonEgg fully supports Ada, C, C++ and Fortran and it has partial support for Go, Java, Objective-C as well as Objective-C++.
@@ -17,10 +21,6 @@ As Obfuscator-LLVM is currently working on the Intermediate Representation (IR),
 **Why giving such a tool freely to bad guys?**
 
 People writing malware, viruses, etc. already heavily use software obfuscation to slow down security analysts. They mainly use ad-hoc tools, some of which are public. But many software developers do not have access to strong software protection tools. Obfuscator-LLVM is there to fill the gap.
-
-**What is tamper-proofing?**
-
-Software tamper-proofing consists in generating code that is able to detect modifications, and to react to it. Currently, Obfuscator-LLVM does not implement code tamper-proofing, but we are working on it intensely. 
 
 **How secure is Obfuscator-LLVM?**
 
