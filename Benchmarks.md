@@ -184,7 +184,6 @@ options:bn(64,64) rc4(ptr,char) des(idx,cisc,16,int) aes(partial) idea(int) blow
 compiler: obfuscator-llvm/working_branch/obfuscator-llvm/build/bin/Release/clang -mllvm -bcf -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -arch x86_64 -O3 -DL_ENDIAN -Wall
 The 'numbers' are in 1000s of bytes per second processed.
 type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
-md2                  0.00         0.00         0.00         0.00         0.00 
 mdc2             10612.21k    13122.42k    13659.48k    13918.21k    13724.33k
 md4              25621.31k    90288.81k   252939.78k   484878.34k   658847.06k
 md5              21961.77k    75055.73k   191669.76k   322189.99k   405228.20k
@@ -197,7 +196,6 @@ des ede3         23366.71k    23747.99k    23638.70k    23388.50k    24109.06k
 idea cbc         69217.97k    71003.93k    73387.52k    73095.85k    72747.15k
 seed cbc         69935.84k    70428.27k    70619.14k    70560.77k    70606.85k
 rc2 cbc          35648.29k    36311.14k    36555.95k    36668.76k    36702.89k
-rc5-32/12 cbc        0.00         0.00         0.00         0.00         0.00 
 blowfish cbc     96673.09k   101865.05k   102402.56k   101336.75k   102241.62k
 cast cbc         96373.29k   100780.93k   102187.69k   101858.99k   101837.48k
 aes-128 cbc     154403.95k   155915.35k   156914.43k   161041.41k   161565.35k
@@ -353,7 +351,6 @@ options:bn(64,64) rc4(ptr,char) des(idx,cisc,16,int) aes(partial) idea(int) blow
 compiler: obfuscator-llvm/working_branch/obfuscator-llvm/build/bin/Release/clang -mllvm -fla -mllvm -bcf -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -arch x86_64 -O3 -DL_ENDIAN -Wall
 The 'numbers' are in 1000s of bytes per second processed.
 type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
-md2                  0.00         0.00         0.00         0.00         0.00 
 mdc2              1607.71k     2507.20k     2914.82k     2878.12k     2960.04k
 md4               2898.98k    10879.49k    36362.19k    86066.52k   141926.40k
 md5               2426.18k     8767.02k    27689.22k    60316.67k    92009.81k
@@ -366,7 +363,6 @@ des ede3         20152.11k    21227.11k    21931.84k    21745.66k    21905.41k
 idea cbc          9529.43k    10382.71k    10754.47k    10853.38k    10865.32k
 seed cbc         51284.60k    56245.35k    58530.16k    59684.52k    59604.99k
 rc2 cbc          24369.58k    26518.21k    27434.92k    27708.42k    27526.76k
-rc5-32/12 cbc        0.00         0.00         0.00         0.00         0.00 
 blowfish cbc     71039.83k    85987.67k    92509.27k    93574.14k    95240.90k
 cast cbc         26928.91k    29254.23k    29714.77k    30338.73k    30126.83k
 aes-128 cbc      83415.48k    95679.62k   102994.86k   106767.36k   105622.00k
@@ -438,7 +434,6 @@ options:bn(64,64) rc4(ptr,char) des(idx,cisc,16,int) aes(partial) idea(int) blow
 compiler: obfuscator-llvm/working_branch/obfuscator-llvm/build/bin/Release/clang -mllvm -sub -mllvm -fla -mllvm -bcf -mllvm -boguscf-loop=2 -mllvm -boguscf-prob=100  -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -arch x86_64 -O3 -DL_ENDIAN -Wall
 The 'numbers' are in 1000s of bytes per second processed.
 type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
-md2                  0.00         0.00         0.00         0.00         0.00 
 mdc2               275.30k      592.83k      844.80k      939.35k      980.31k
 md4                370.11k     1472.38k     5720.06k    20774.53k    84631.55k
 md5                334.18k     1335.83k     5155.75k    17650.01k    59845.29k
@@ -451,7 +446,6 @@ des ede3          4827.62k     5900.07k     6351.19k     6586.03k     6640.98k
 idea cbc          1121.39k     1193.03k     1216.51k     1213.10k     1215.15k
 seed cbc          9110.80k    18579.39k    24969.98k    27464.36k    28117.67k
 rc2 cbc           4751.49k     5856.23k     6177.28k     6302.04k     6425.26k
-rc5-32/12 cbc        0.00         0.00         0.00         0.00         0.00 
 blowfish cbc     14607.46k    26964.42k    34604.03k    37319.68k    37513.90k
 cast cbc          9846.67k    14213.85k    16542.81k    17193.30k    17255.08k
 aes-128 cbc       7595.90k    14215.59k    17965.82k    19381.93k    19415.04k
