@@ -4,7 +4,7 @@ Here is a list of the current and past contributors to the Obfuscator-LLVM proje
 
 * Julien **Rinaldini** is a software developer having worked since September 2010 on the Obfuscator-LLVM project; he is the author of the control flow flattening pass. He currently writes his master thesis on procedure merging techniques. Julien holds a bachelor degree in software development from [HEIG-VD](http://www.heig-vd.ch/international). He can be reached through the e-mail address `pyknite -at- o-llvm.org` or through his Twitter account [`@pyknite`](https://twitter.com/pyknite).
 
-* Johan **Wehrli** is a software developer. He has worked since February 2013 on the Obfuscator-LLVM project and he currently writes his master thesis on code tamper-proofing techniques. Johan holds a bachelor degree in software development from [HEIG-VD](http://www.heig-vd.ch/international). He can be reached through the e-mail address `johan -at- o-llvm.org` or through his Twitter account [`@cryptopathe`](https://twitter.com/jowehrli).
+* Johan **Wehrli** is a software developer. He has worked since February 2013 on the Obfuscator-LLVM project and he currently writes his master thesis on code tamper-proofing techniques. Johan holds a bachelor degree in software development from [HEIG-VD](http://www.heig-vd.ch/international). He can be reached through the e-mail address `jo -at- o-llvm.org` or through his Twitter account [`@cryptopathe`](https://twitter.com/jowehrli).
 
 * Julie **Michielin** is a security engineer currently working for [Kudelski Security](http://www.kudelskisecurity.com). She wrote the bogus control flow insertion pass and several instruction substitutions. Julie holds a bachelor degree in software development from [HEIG-VD](http://www.heig-vd.ch/international).
 
