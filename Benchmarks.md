@@ -6,8 +6,8 @@ Software protection is inevitably linked with increased code size and slower per
 
 * OpenSSL 1.0.1e, compiled with no obfuscation and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz under Mac OS X 10.8.5. 
 
-Size of `libcrypto.a`: 3'371'184 bytes
-Size of `libssl.a`   :   592'336 bytes 
+  * Size of `libcrypto.a`: 3'371'184 bytes
+  * Size of `libssl.a`   :   592'336 bytes 
 
 ```
 OpenSSL 1.0.1e 11 Feb 2013
