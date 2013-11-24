@@ -1,1 +1,1 @@
-No news at the moment, but stay tunned !
+* [24/11/2013] Next release of LLVM (version 3.4) is scheduled to December 23rd, 2013. We hope to be able to release the first version of Obfuscator-LLVM before Christmas.
