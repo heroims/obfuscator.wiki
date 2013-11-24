@@ -48,4 +48,4 @@ Obfuscator-LLVM is heavily randomized. It makes use of a cryptographically secur
 
 **How much slower is obfuscated code?**
 
-Obfuscated code will certainly be slower than non-protected one, but it is very difficult to give a generic answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, optimizations used, etc.) 
+Obfuscated code will certainly be slower than non-protected one, but it is very difficult to give a generic answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, optimizations used, etc.).
