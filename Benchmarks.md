@@ -175,7 +175,8 @@ dsa 2048 bits 0.001441s 0.001680s    694.2    595.1
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -bcf` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
 
-
+  * Size of `libcrypto.a`:  3'395'424 bytes
+  * Size of `libssl.a`   :    593'936 bytes 
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -fla` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
 
@@ -263,7 +264,12 @@ dsa 2048 bits 0.013680s 0.016529s     73.1     60.5
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -fla -mllvm -bcf` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
 
+  * Size of `libcrypto.a`:  5'704'064 bytes
+  * Size of `libssl.a`   :  1'191'376 bytes 
 
 
 * OpenSSL 1.0.1e, compiled with `-mllvm -sub -mllvm -fla -mllvm -bcf -mllvm -boguscf-loop=2 -mllvm -boguscf-prob=100` and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz.
+
+  * Size of `libcrypto.a`: 21'441'280 bytes
+  * Size of `libssl.a`   :  5'003'640 bytes 
 
