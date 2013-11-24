@@ -1,6 +1,6 @@
 Here is a list of the current and past contributors to the Obfuscator-LLVM project :
 
-* [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland ([HEIG-VD](http://www.heig-vd.ch)). He has initiated the Obfuscator-LLVM project, and mainly serves as project manager, crazy idea generator and bug hunter.
+* [Pascal **Junod**](http://crypto.junod.info) is an applied cryptographer working as a professor of information security at the University of Applied Sciences and Arts Western Switzerland ([HEIG-VD](http://www.heig-vd.ch/international)). He has initiated the Obfuscator-LLVM project, and mainly serves as project manager, crazy idea generator and bug hunter.
 
 * Julien **Rinaldini** is a software developer currently terminating a master in engineering. He has worked since September 2010 on the Obfuscator-LLVM project and is the author of the code flattening pass. He currently writes his master thesis on procedure merging techniques. 
 
