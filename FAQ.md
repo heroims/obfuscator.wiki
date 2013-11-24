@@ -45,7 +45,7 @@ Please read our [How to Contribute](wiki/How to Contribute) page.
 
 **Obfuscator-LLVM appears to produce different binaries each time it is called. Why?**
 
-Obfuscator-LLVM is heavily randomized. It makes use of a cryptographically secure pseudo-random generator (PRNG) built around the AES128 block cipher operated in counter mode. Every time the compiler is invoked, the PRNG is seeded through `/dev/random`. If you need to generate two times the same binary, you can seed the PRNG through the `-mllvm -aesSeed=DEADBEEFDEADBEEFCAFEBABECAFEBABE` compilation flag, by providing the seed as a 128-bit value expressed in hexadecimal notation.
+Obfuscator-LLVM inner workings are heavily randomized. They make use of a cryptographically secure pseudo-random generator (PRNG) built around the AES128 block cipher operated in counter mode. Every time the compiler is invoked, the PRNG is seeded through `/dev/random`. If you need to generate two times the same binary, you can seed the PRNG through the `-mllvm -aesSeed=DEADBEEFDEADBEEFCAFEBABECAFEBABE` compilation flag, by providing the seed as a 128-bit value expressed in hexadecimal notation.
 
 **Why giving such a tool freely to bad guys?**
 
