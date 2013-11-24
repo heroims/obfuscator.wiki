@@ -1,6 +1,10 @@
 # Description 
 
-The purpose of this pass is to completely flatten the control flow graph of a program.
+The purpose of this pass is to completely flatten the control flow graph of a program. 
+
+For a detailed explanation of the technique, see for instance the paper of T László and Á Kiss, [_Obfuscating C++ programs via control flow flattening_](http://ac.inf.elte.hu/Vol_030_2009/003.pdf), Annales Univ. Sci. Budapest., Sect. Comp. 30 (2009) 3-19. 
+
+Note however that our algorithm **fully** flattens the control flow, which is not the case of the one of László and Kiss.
 
 # Available Compiler Options
 
