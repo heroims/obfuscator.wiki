@@ -1,4 +1,4 @@
-Obfuscation is inevitably linked with increased code size and slower performances. On this page, we publish benchmarks for various combinations of compilation flags.
+Software protection is inevitably linked with increased code size and slower performances. On this page, we publish benchmarks for various combinations of compilation flags.
 
 ## OpenSSL
 
