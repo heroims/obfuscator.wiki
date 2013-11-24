@@ -12,7 +12,7 @@ Software tamper-proofing consists in generating code that is able to detect modi
 
 **How secure is Obfuscator-LLVM?**
 
-For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. Still, we expect that future releases will increase the security level in a significant way.  
+For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. In particular, the fact that constants data and buffers are not scrambled for the moment helps a lot reverse engineers. Of course, we expect that future releases will increase the security level in a significant way.  
 
 **How much slower is obfuscated code?**
 
