@@ -24,15 +24,15 @@ People writing malware, viruses, etc. already heavily use software obfuscation t
 
 **How secure is Obfuscator-LLVM?**
 
-For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it can slow down a bit a lambda reverse engineer, but it will probably not be able to slow down a skilled reverse engineer for a very long time. Still, we expect that future releases will increase the security level in a significant way.  
+For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. Still, we expect that future releases will increase the security level in a significant way.  
 
 **How was tested Obfuscator-LLVM?**
 
-Obviously, ensuring that a compiler produces functionally correct code is not an easy task. We currently test on several cryptographic libraries, like OpenSSL, GMP, libtomcrypt, that possess extensive test suites, to verify that the produced code is correct. We have also tested it on non-cryptographic software, like MySQL and Imagemagick.  
+Obviously, ensuring that a compiler produces functionally correct code is not an easy task. We currently test on several cryptographic libraries, like [OpenSSL](http://www.openssl.org), [GMP](http://www.gmplib.org), [libtomcrypt](http://libtom.org/?page=features&newsitems=5&whatfile=crypt), that possess extensive test suites, to verify that the produced code is correct. We have also tested it on non-cryptographic software, like [MySQL](http://www.mysql.com) and [Imagemagick](http://www.imagemagick.org/script/index.php).  
 
 **Can I use Obfuscator-LLVM in production code?**
 
-Definitely, no! At the moment, although we are pretty confident about its correct working, Obfuscator-LLVM needs probably far more testing in many different conditions and scenarios before one can use it in production code. Consider it as an advanced prototype!
+Probably not! At the moment, although we are pretty confident about its correct working, Obfuscator-LLVM needs probably far more testing in many different conditions and scenarios before one can use it in production code. Consider it as an advanced prototype!
 
 **Why publishing an obfuscating compiler as open-source code? Isn't code obfuscation security by obscurity?**
 
