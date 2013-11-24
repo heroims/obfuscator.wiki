@@ -2,7 +2,7 @@ Software protection is inevitably linked with increased code size and slower per
 
 ## OpenSSL
 
-[OpenSSL](http://www.openssl.org) is the most widely deployed open-source cryptographic toolkit.
+[OpenSSL](http://www.openssl.org) is the most widely deployed open-source cryptographic toolkit. 
 
 * OpenSSL 1.0.1e, compiled with no obfuscation and standard compilation flags, C-only 64-bit implementations, run on an Intel Core i7 clocked @ 2.4 GHz under Mac OS X 10.8.5. 
 
