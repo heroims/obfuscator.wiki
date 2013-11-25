@@ -16,9 +16,9 @@ Note that this source tree contain LLVM and Clang.
 # How to use it
 The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend from Clang. The current available flags are :
 
-1. `-fla` for the [code flattening](Code_Flattening) pass
-2. `-sub` for the [instruction substitution](Instructions_Substitution) pass
-3. `-bcf` for the [bogus control flow](Bogus_Control_Flow) pass
+1. `-fla` for the [control flow flattening](Control Flow Flattening) pass
+2. `-sub` for the [instruction substitution](Instructions Substitution) pass
+3. `-bcf` for the [bogus control flow](Bogus Control Flow) pass
 
 Imagine that you have a code file named `test.c` and that you want to use the substitution pass; just call `clang` like that :
 ```
