@@ -49,4 +49,4 @@ $ ./configure
 $ make
 ```
 
-If you have questions, don't hesitate to [contact](Contribute) us.
+If you have questions, don't hesitate to [contact](How to Contribute) us.
