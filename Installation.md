@@ -2,7 +2,7 @@ You will find here some informations on how to get, build and use our project.
 
 # Getting the sources and building
 
-At the moment, we maintain two branches: the first one, named `clang-425.0.24`, is the latest official (i.e., non-dev) version released by the LLVM team (currently, v3.3); the second one, named `llvm-clang`, is the latest open-sourced version provided by Apple. 
+At the moment, we maintain two branches: the first one, named `clang-425.0.24`, is the latest official (i.e., non-dev) version released by the LLVM team (currently, v3.3, also available via the tag `LLVM3.3`); the second one, named `llvm-clang`, is the latest open-sourced version provided by Apple. 
 
 To get the latest version of the LLVM branch, you can use the following commands:
 ```
