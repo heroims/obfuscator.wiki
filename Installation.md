@@ -2,16 +2,19 @@ You will find here some informations on how to get, build and use our project.
 
 # Getting the sources and building
 
-At the moment, we maintain two branches: the first one, named `clang-425.0.24`, is the latest official (i.e., non-dev) version released by the LLVM team (currently, v3.3, also available via the tag `LLVM3.3`); the second one, named `llvm-clang`, is the latest open-sourced version [provided by Apple](http://www.opensource.apple.com/source/clang/). 
+We maintain several branches: the one named `llvm-3.4` is the latest official (i.e., non-dev) version released by the LLVM team, i.e., the version 3.4 released on January 6th, 2014; the one named `clang-425.0.24` is the latest open-sourced version [provided by Apple](http://www.opensource.apple.com/source/clang/), and it relies on LLVM 3.2. Older branches are also available: `llvm-3.3`
+
+At the moment, all our obfuscation transforms have been ported in all branches. 
 
 To get the latest version of the LLVM branch, you can use the following commands:
 ```
-$ git clone -b llvm-clang https://github.com/obfuscator-llvm/obfuscator.git
+$ git clone -b llvm-3.4 https://github.com/obfuscator-llvm/obfuscator.git
 $ mkdir build
 $ cd build
 $ cmake -DCMAKE_BUILD_TYPE:String=Release ../obfuscator/
 $ make -j5
 ```
+Older branches can be accordingly be cloned. 
 
 To get the latest version of the Apple branch, you can use the following commands:
 ```
