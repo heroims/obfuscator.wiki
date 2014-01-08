@@ -37,9 +37,9 @@ int main(int argc, char** argv) {
     switch(b) {
       case 0:
         if(a == 0)
-          b == 1;
+          b = 1;
         else
-          b == 2;
+          b = 2;
         break;
       case 1:
         return 1;
