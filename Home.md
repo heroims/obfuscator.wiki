@@ -10,3 +10,4 @@ The aim of this project is to provide an open-source fork of the [LLVM](http://w
 * [How to Contribute](wiki/How to Contribute)
 * [Contributors](wiki/Contributors)
 * [License](wiki/License)
+* [Xcode Plugin](wiki/Xcode-Plugin)
