@@ -35,6 +35,8 @@ The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend f
 2. `-sub` for the [instruction substitution](Instructions Substitution) pass
 3. `-bcf` for the [bogus control flow](Bogus Control Flow) pass
 
+For annotations, see [Functions annotations](Functions annotations)
+
 Imagine that you have a code file named `test.c` and that you want to use the substitution pass; just call `clang` like that :
 ```
 $ path_to_the/build/bin/clang test.c -o test -mllvm -sub
