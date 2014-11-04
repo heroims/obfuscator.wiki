@@ -9,8 +9,6 @@ Note however that our algorithm **fully** flattens the control flow, which is no
 # Available Compiler Options
 
 * `-mllvm -fla`: activates control flow flattening
-* `-mllvm -funcFLA="func1,func2,func3"`: if control flow flattening is activated, apply it only on functions `func1`, `func2` and `func3`
-* `-mllvm -perFLA=20`: if control flow flattening is activated, apply it  with a probability of 20% on each function
 
 # Implemented Technique
 
