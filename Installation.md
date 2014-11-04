@@ -8,7 +8,7 @@ At the moment, all our obfuscation transforms have been ported in all branches.
 
 To get the latest version of the LLVM branch, you can use the following commands:
 ```
-$ git clone -b llvm-3.4 https://github.com/obfuscator-llvm/obfuscator.git
+$ git clone -b llvm-3.5 https://github.com/obfuscator-llvm/obfuscator.git
 $ mkdir build
 $ cd build
 $ cmake -DCMAKE_BUILD_TYPE:String=Release ../obfuscator/
