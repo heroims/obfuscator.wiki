@@ -16,15 +16,6 @@ $ make -j5
 ```
 Older branches can be accordingly be cloned. 
 
-To get the latest version of the Apple branch, you can use the following commands:
-```
-$ git clone -b clang-425.0.24 https://github.com/obfuscator-llvm/obfuscator.git
-$ mkdir build
-$ cd build
-$ cmake -DCMAKE_BUILD_TYPE:String=Release ../obfuscator/
-$ make -j5
-```
-
 When the build is finished, you should have all the binaries in `build/bin`.
 Note that this source tree contain LLVM and Clang.
 
