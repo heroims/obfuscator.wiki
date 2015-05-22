@@ -39,6 +39,23 @@ Probably not! At the moment, although we are pretty confident about its correct 
 
 It is true that, in a certain way, implementing software protection techniques is bringing security by obscurity to software. However, we feel that it must be possible to audit the inner working of an obfuscating compiler, in order to rule out backdoor insertions. The price to pay is that automated reverse-engineering tools specifically targeting Obfuscator-LLVM will be easier to write. 
 
+**How can I cite Obfuscator-LLVM in an academic context?**
+
+You can cite Obfuscator-LLVM using the following Bibtex entry:
+
+```
+@INPROCEEDINGS{ieeespro2015-JunodRWM,
+  author={Pascal Junod and Julien Rinaldini and Johan Wehrli and Julie Michielin},
+  booktitle={Proceedings of the {IEEE/ACM} 1st International Workshop on Software Protection, {SPRO'15}, Firenze, Italy, May 19th, 2015},
+  editor = {Brecht Wyseur},
+  publisher = {IEEE},
+  title={Obfuscator-{LLVM} -- Software Protection for the Masses},
+  year={2015},
+  pages={3--9},
+  doi={10.1109/SPRO.2015.10},
+}
+```
+
 **How can I contribute to Obfuscator-LLVM?**
 
 Please read our [How to Contribute](wiki/How to Contribute) page.
