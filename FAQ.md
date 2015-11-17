@@ -14,10 +14,13 @@ Software tamper-proofing consists in generating code that is able to detect modi
 
 For the moment, Obfuscator-LLVM should **not** be considered as being very secure. By this, we think that it is likely to slow down a lambda reverse engineer, but it will probably not be able to make the work of a skilled reverse engineer extremely difficult. In particular, the fact that constants data and buffers are not scrambled for the moment helps a lot the reverse engineering process. Of course, we expect that future releases will increase the security level in a significant way.  
 
+**Does a commercial version of Obfuscator-LLVM exist?**
+
+Yes. A commercial version of Obfuscator-LLVM is developped and commercialized by [strong.codes](https://strong.codes), a Switzerland-based startup company. This commercial version offers much advanced capabilities and is based on the latest version of LLVM. [strong.codes](https://strong.codes) offers support and custom development services as well.
+
 **How much slower is obfuscated code?**
 
 Obfuscated code will certainly be slower than non-protected one, but it is very difficult to give a generic answer to this question, as it depends on many different parameters (nature of the code, obfuscating probabilities, optimizations used, etc.). You must also expect that the code size will grow.
-
 
 **Which programming languages are supported by Obfuscator-LLVM?**
 
@@ -67,4 +70,3 @@ Obfuscator-LLVM inner workings are heavily randomized. They make use of a crypto
 **Why giving such a tool freely to bad guys?**
 
 People writing malware, viruses, etc. already heavily use software obfuscation to slow down security analysts. They mainly use ad-hoc tools, some of which are public. But many software developers do not have access to strong software protection tools. Obfuscator-LLVM is there to fill the gap.
-
