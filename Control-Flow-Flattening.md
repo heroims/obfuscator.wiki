@@ -9,6 +9,8 @@ Note however that our algorithm **fully** flattens the control flow, which is no
 # Available Compiler Options
 
 * `-mllvm -fla`: activates control flow flattening
+* `-mllvm -split`: activates basic block splitting. Improve the flattening when applied together.
+* `-mllvm -split_num=3`: if the pass is activated, applies it 3 times on each basic block. Default: 1
 
 # Implemented Technique
 
@@ -56,13 +58,12 @@ the program flow is controlled by a `switch` and the variable `b`.
 
 Here, it's what it looks like for the control flow generated before the flattening : 
 
-<p align="center">
-<img src="images/main_c.png" alt="main_c"/>
-</p>
+
+![Without fla](https://github.com/obfuscator-llvm/obfuscator/wiki/images/main_c.png)
 
 After the flattening, we get the following instruction flow:
 
-![main_c_fla](images/main_c_fla.png)
+![With fla](https://github.com/obfuscator-llvm/obfuscator/wiki/images/main_c_fla.png)
 
 As one can see, the main difference between the example in pure C, the 
 IR version is completely flattened.
