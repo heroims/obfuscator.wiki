@@ -61,7 +61,7 @@ You can cite Obfuscator-LLVM using the following Bibtex entry:
 
 **How can I contribute to Obfuscator-LLVM?**
 
-Please read our [How to Contribute](wiki/How to Contribute) page.
+Please read our [[How to Contribute|How to Contribute]] page.
 
 **Obfuscator-LLVM appears to produce different binaries each time it is called. Why?**
 
