@@ -26,9 +26,9 @@ int main(int argc, char** argv) {
 
 translates to the following intermediate representation:
 
-![Without BCF](../images/main_c.png)
+![Without BCF](https://github.com/obfuscator-llvm/obfuscator/wiki/images/main_c.png)
 
 
 After the bogus controlflow pass, we might obtain the following flow graph :
 
-![With BCF](../images/main_c_bcf.png)
+![With BCF](https://github.com/obfuscator-llvm/obfuscator/wiki/images/main_c_bcf.png)
