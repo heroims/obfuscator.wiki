@@ -19,11 +19,11 @@ You can cite Obfuscator-LLVM using the following Bibtex entry:
 A commercial version of Obfuscator-LLVM implementing much more advanced capabilities is available through [strong.codes](https://strong.codes).
 
 
-* [Features](wiki/Features)
-* [Benchmarks](wiki/Benchmarks)
-* [Installation](wiki/Installation)
-* [News](wiki/News)
-* [FAQ](wiki/FAQ)
-* [How to Contribute](wiki/How to Contribute)
-* [Contributors](wiki/Contributors)
-* [License](wiki/License)
+* [[Features|Features]]
+* [[Benchmarks|Benchmarks]]
+* [[Installation|Installation]]
+* [[News|News]]
+* [[FAQ|FAQ]]
+* [[How to Contribute|How to Contribute]]
+* [[Contributors|Contributors]]
+* [[License|License]]
