@@ -6,9 +6,8 @@ The original basic block is also cloned and filled up with junk instructions cho
 # Available Compiler Options
 
 * `-mllvm -bcf`: activates the bogus control flow pass
-* `-mllvm -perBCF=20`: if the pass is activated, applies it on all functions with a probability of 20%. Default: 100
-* `-mllvm -boguscf-loop=3`: if the pass is activated, applies it 3 times on a function. Default: 1
-* `-mllvm -boguscf-prob=40`: if the pass is activated, a basic bloc will be obfuscated with a probability of 40%. Default: 30
+* `-mllvm -bcf_loop=3`: if the pass is activated, applies it 3 times on a function. Default: 1
+* `-mllvm -bcf_prob=40`: if the pass is activated, a basic bloc will be obfuscated with a probability of 40%. Default: 30
 
 # Implemented Technique
 
@@ -27,12 +26,9 @@ int main(int argc, char** argv) {
 
 translates to the following intermediate representation:
 
-<p align="center">
-<img src="images/main_c.png" alt="main_c"/>
-</p>
+![Without BCF](../images/main_c.png)
+
 
 After the bogus controlflow pass, we might obtain the following flow graph :
 
-<p align="center">
-<img src="images/main_c_bcf.png" alt="main_c_bcf"/>
-</p>
+![With BCF](../images/main_c_bcf.png)
