@@ -9,6 +9,7 @@ Currently, only operators on integers are available, as substituting operators o
 # Available Compiler Options
 
 * `-mllvm -sub`: activate instructions substitution
+* `-mllvm -sub_loop=3`: if the pass is activated, applies it 3 times on a function. Default : 1.
 
 # Implemented Techniques
 
