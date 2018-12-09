@@ -51,7 +51,8 @@ If you have questions, don't hesitate to [contact](How to Contribute) us.
 
 To use [o-llvm](https://github.com/obfuscator-llvm/obfuscator/) within [Xcode](https://developer.apple.com/xcode/), you have to write a Xcode plugin.
 
-This tutorial is based on [this one](http://hamelot.co.uk/programming/add-custom-compiler-to-xcode/). It was tested with Xcode 8.2.
+This tutorial is based on [this one](http://hamelot.co.uk/programming/add-custom-compiler-to-xcode/). It was tested with Xcode 8.2. It‘s still available in Xcode9 but need to set `Enable Index-While-Building` to `NO`.
+
 ***
 ```
 $ cd /Applications/Xcode.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer/Library/Xcode/Plug-ins/
