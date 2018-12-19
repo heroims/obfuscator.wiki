@@ -11,7 +11,7 @@ To get the latest version of the LLVM branch, you can use the following commands
 $ git clone -b llvm-4.0 https://github.com/obfuscator-llvm/obfuscator.git
 $ mkdir build
 $ cd build
-$ cmake -DCMAKE_BUILD_TYPE=Release ../obfuscator/
+$ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON ../obfuscator/
 $ make -j7
 ```
 Older branches can be accordingly be cloned. 
@@ -53,6 +53,12 @@ To use [o-llvm](https://github.com/obfuscator-llvm/obfuscator/) within [Xcode](h
 
 This tutorial is based on [this one](http://hamelot.co.uk/programming/add-custom-compiler-to-xcode/). It was tested with Xcode 8.2. It‘s still available in Xcode9 but need to set `Enable Index-While-Building` to `NO`.
 
+In Xcode 10 you must create Toolchains .
+```
+cd build
+sudo make install-xcode-toolchain
+mv /usr/local/Toolchains  /Library/Developer/
+```
 ***
 ```
 $ cd /Applications/Xcode.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer/Library/Xcode/Plug-ins/
