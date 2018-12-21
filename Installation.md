@@ -53,12 +53,6 @@ To use [o-llvm](https://github.com/obfuscator-llvm/obfuscator/) within [Xcode](h
 
 This tutorial is based on [this one](http://hamelot.co.uk/programming/add-custom-compiler-to-xcode/). It was tested with Xcode 8.2. It‘s still available in Xcode9 but need to set `Enable Index-While-Building` to `NO`.
 
-In Xcode 10 you must create Toolchains .
-```
-cd build
-sudo make install-xcode-toolchain
-mv /usr/local/Toolchains  /Library/Developer/
-```
 ***
 ```
 $ cd /Applications/Xcode.app/Contents/PlugIns/Xcode3Core.ideplugin/Contents/SharedSupport/Developer/Library/Xcode/Plug-ins/
@@ -125,3 +119,11 @@ Now, you can open Xcode and set the new compiler in your project settings:
 And you can add your obfuscation flags to the `CXXFLAGS` or `CFLAGS` like that:
 
 ![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/flag.png)
+
+***
+In Xcode 10 you must create Toolchains .
+```
+cd build
+sudo make install-xcode-toolchain
+mv /usr/local/Toolchains  /Library/Developer/
+```
