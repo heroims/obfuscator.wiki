@@ -127,3 +127,5 @@ cd build
 sudo make install-xcode-toolchain
 mv /usr/local/Toolchains  /Library/Developer/
 ```
+![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/WechatIMG3.png)
+![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/WechatIMG4.jpeg)
