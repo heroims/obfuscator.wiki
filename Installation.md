@@ -114,11 +114,11 @@ $ sudo plutil -convert binary1 Obfuscator\ 3.4.strings
 ***
 Now, you can open Xcode and set the new compiler in your project settings:
 
-![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/build.png)
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build.png)
 
 And you can add your obfuscation flags to the `CXXFLAGS` or `CFLAGS` like that:
 
-![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/flag.png)
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/flag.png)
 
 ***
 In Xcode 10 you must create Toolchains .
@@ -127,5 +127,5 @@ cd build
 sudo make install-xcode-toolchain
 mv /usr/local/Toolchains  /Library/Developer/
 ```
-![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/build1.png)
-![Xcode build settings](https://github.com/obfuscator-llvm/obfuscator/wiki/images/build2.png)
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build1.png)
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build2.png)
