@@ -129,3 +129,14 @@ mv /usr/local/Toolchains  /Library/Developer/
 ```
 ![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build1.png)
 ![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build2.png)
+
+***
+In Xcode 12 and Later you must set C++ Language Dialect and C++ Standard Library.
+```
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON -DLLVM_ENABLE_PROJECTS="clang;libcxx;libcxxabi" ../obfuscator/
+make -j7
+sudo make install-xcode-toolchain
+mv /usr/local/Toolchains  /Library/Developer/
+```
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/wiki/images/build3.png)
