@@ -139,4 +139,4 @@ make -j7
 sudo make install-xcode-toolchain
 mv /usr/local/Toolchains  /Library/Developer/
 ```
-![Xcode build settings](https://github.com/heroims/obfuscator/wiki/wiki/images/build3.png)
+![Xcode build settings](https://github.com/heroims/obfuscator/wiki/images/build3.png)
