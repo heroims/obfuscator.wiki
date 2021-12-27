@@ -47,6 +47,103 @@ $ make
 
 If you have questions, don't hesitate to [contact](How to Contribute) us.
 
+# Integration into Visual Studio
+
+```
+cmake -G "Visual Studio 16 2019" -DCMAKE_BUILD_TYPE=Release ../obfuscator/
+```
+
+ Please consult the  [official documentation](https://docs.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170)
+
+# Integration into NDK
+
+To install CMake and the default NDK in Android Studio, do the following:
+
+1. With a project open, click **Tools > SDK Manager**.
+2. Click the **SDK Tools** tab.
+3. Select the **NDK (Side by side)** and **CMake** checkboxes.
+
+![install-NDK](https://github.com/heroims/obfuscator/wiki/images/install-NDK.png)
+
+You have multiple versions of the NDK installed and you want to use a specific one. In this case, specify the version using the `android.ndkVersion` property in the module's `build.gradle` file, as shown in the following code sample.
+
+```
+android {
+    ndkVersion "major.minor.build" // e.g.,  ndkVersion "21.3.6528147"
+}
+```
+
+
+
+## Use ndk-build
+
+```
+cp -r Android/sdk/ndk/xx.x.xxxxxx/toolchains/llvm Android/sdk/ndk/xx.x.xxxxxx/toolchains/ollvm
+
+rm -rf Android/sdk/ndk/xx.x.xxxxxx/toolchains/ollvm/prebuilt/darwin-x86_64/bin
+rm -rf Android/sdk/ndk/xx.x.xxxxxx/toolchains/ollvm/prebuilt/darwin-x86_64/lib64
+
+mv build/bin Android/sdk/ndk/xx.x.xxxxxx/toolchains/ollvm/prebuilt/darwin-x86_64/
+mv -r build/lib/ Android/sdk/ndk/xx.x.xxxxxx/toolchains/ollvm/prebuilt/darwin-x86_64/lib64/
+
+cp -r Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/⁨toolchains/aarch64-linux-android-clang Android/sdk/ndk/xx.x.xxxxxx/build⁩/⁨core⁩/⁨toolchains/aarch64-linux-android-clang-ollvm
+
+cp -r Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/⁨toolchains/arm-linux-androideabi-clang⁩ Android/sdk/ndk/xx.x.xxxxxx/build⁩/⁨core⁩/⁨toolchains/arm-linux-androideabi-clang-ollvm
+
+cp -r Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/⁨toolchains/x86_64-clang Android/sdk/ndk/xx.x.xxxxxx/build⁩/⁨core⁩/⁨toolchains/x86_64-clang-ollvm
+
+cp -r Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/⁨toolchains/x86-clang-clang⁩ Android/sdk/ndk/xx.x.xxxxxx/build⁩/⁨core⁩/⁨toolchains/x86-clang-ollvm
+```
+
+Change `Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/xxxxxx-ollvm/setup.mk`
+
+```
+TOOLCHAIN_NAME := ollvm
+TOOLCHAIN_ROOT := $(call get-toolchain-root,$(TOOLCHAIN_NAME))
+TOOLCHAIN_PREFIX := $(TOOLCHAIN_ROOT)/bin
+```
+
+![install-NDK](https://github.com/heroims/obfuscator/wiki/images/setup.png)
+
+Change `Android/sdk/ndk/xx.x.xxxxxx/⁨build⁩/⁨core⁩/setup-toolchain.mk`
+
+```
+ 		ifneq ($(words $(TARGET_TOOLCHAIN_LIST)),1)
+        $(call __ndk_error,Expected two items in TARGET_TOOLCHAIN_LIST, \
+            found "$(TARGET_TOOLCHAIN_LIST)")
+    endif
+```
+
+Then:
+
+```
+ 		ifneq ($(words $(TARGET_TOOLCHAIN_LIST)),2)
+        $(call __ndk_error,Expected two items in TARGET_TOOLCHAIN_LIST, \
+            found "$(TARGET_TOOLCHAIN_LIST)")
+    endif
+```
+
+### In Project
+
+ `Android.mk`
+
+```
+LOCAL_CFLAGS += -mllvm -sub -mllvm -bcf -mllvm -fla
+```
+
+`Application.mk`
+
+```
+APP_ABI := x86 armeabi-v7a x86_64 arm64-v8a mips armeabi mips64
+NDK_TOOLCHAIN_VERSION := ollvm
+```
+
+
+
+## Use CMake
+
+Copy ndk's version folder ,replace bin and lib or lib64 folder.
+
 # Integration into Xcode
 
 To use [o-llvm](https://github.com/obfuscator-llvm/obfuscator/) within [Xcode](https://developer.apple.com/xcode/), you have to write a Xcode plugin.
