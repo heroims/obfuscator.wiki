@@ -27,6 +27,9 @@ Note that this source tree contain LLVM and Clang.
 # How to use it
 The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend from Clang. The current available flags are :
 
+llvm 13 and later 
+if use legacy pass manager, add cflag `-flegacy-pass-manager` or `cmake -DLLVM_USE_NEWPM=OFF`. 
+
 1. `-fla` for the [[control flow flattening|Control Flow Flattening]] pass
 2. `-sub` for the [[instruction substitution|Instructions Substitution]] pass
 3. `-bcf` for the [[bogus control flow|Bogus Control Flow]] pass
