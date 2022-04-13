@@ -14,6 +14,11 @@ $ cd build
 $ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON ../obfuscator/
 $ make -j7
 ```
+llvm-10 and later
+```
+$ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON ../obfuscator/llvm
+```
+
 Older branches can be accordingly be cloned. 
 
 When the build is finished, you should have all the binaries in `build/bin`.
