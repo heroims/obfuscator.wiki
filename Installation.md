@@ -19,6 +19,11 @@ llvm-10 and later
 $ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON ../obfuscator/llvm
 ```
 
+llvm-13 and later
+```
+$ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_CREATE_XCODE_TOOLCHAIN=ON -DLLVM_ENABLE_NEW_PASS_MANAGER=OFF ../obfuscator/llvm
+```
+
 Older branches can be accordingly be cloned. 
 
 When the build is finished, you should have all the binaries in `build/bin`.
@@ -28,7 +33,7 @@ Note that this source tree contain LLVM and Clang.
 The simplest way to use Obfuscator-LLVM, is to pass a flag to the LLVM backend from Clang. The current available flags are :
 
 llvm 13 and later 
-if use legacy pass manager, add cflag `-flegacy-pass-manager` or `cmake -DLLVM_USE_NEWPM=OFF`. 
+if use legacy pass manager, add cflag `-flegacy-pass-manager` or `cmake -DLLVM_ENABLE_NEW_PASS_MANAGER=OFF`. 
 
 1. `-fla` for the [[control flow flattening|Control Flow Flattening]] pass
 2. `-sub` for the [[instruction substitution|Instructions Substitution]] pass
